@@ -5,4 +5,4 @@ This guide does not cover the installation of Linux, but it is assumed that you 
 
 [Setting up Git & Getting the Code!](https://github.com/hephaestus9/qubo/wiki/Setting-up-Git)
 
-[Building qubo From Source](#)
+[Building qubo From Source](https://github.com/hephaestus9/qubo/wiki/Building-qubo)
