@@ -16,7 +16,7 @@ After the project has been forked you should be looking at the code in your acco
 `    git clone https://github.com/hephaestus9/qubo.git
 `
 
-` cd qubo
+` cd qubo`
 
 `git remote -v`
 
